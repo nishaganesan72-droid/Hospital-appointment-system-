@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="register-container">
+
+        <h1>HealthCare+</h1>
+        <h2>Create Account</h2>
+
+        <p>Register to book your doctor appointment</p>
+
+        <form id="registerForm">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Create password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p>Already have an account? <a href="#">Login</a></p>
+
+<div class="login-container">
+
+    <h2>Welcome Back!</h2>
+    <p>Login to your account</p>
+
+    <form id="loginForm">
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+    </div>
+
+
+<div class="home-container" id="homePage">
+<button onclick="logout()">Logout</button>
+    <h1>Welcome to HealthCare+</h1>
+    <p>Your Health, Our Priority</p>
+
+    <input type="text" id="doctorSearch"
+placeholder="Search for doctors..."
+      onkeyup="searchDoctors()">
+
+    <h2>Our Services</h2>
+
+    <div class="service">
+        <h3>Find a Doctor</h3>
+        <p>Choose the right doctor for your health.</p>
+    </div>
+
+    <div class="service">
+        <h3>Book Appointment</h3>
+        <p>Schedule your hospital visit easily.</p>
+    </div>
+
+    <div class="service">
+        <h3>Appointment Details</h3>
+        <p>View your appointment information.</p>
+    </div>
+
+</div>
+  
+<div class="appointment-container">
+
+    <h2>Book Your Appointment</h2>
+
+    <form id="appointmentForm">
+
+        <label>Patient Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Select Doctor</label>
+        <select required>
+            <option value="">Choose Doctor</option>
+            <option>Dr. Arun - Cardiologist</option>
+            <option>Dr. Priya - Dentist</option>
+            <option>Dr. Kumar - General Physician</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" required>
+
+        <label>Appointment Time</label>
+        <input type="time" required>
+
+        <button type="submit">Confirm Appointment</button>
+
+    </form>
+
+</div>
+  
+<div class="my-appointments">
+
+    <h2>My Appointments</h2>
+
+    <div id="appointmentDetails">
+        <p>No appointments booked yet.</p>
+    </div>
+
+</div>
+
+<div class="doctors-container">
+
+    <h2>Our Doctors</h2>
+    <p>Choose the right doctor for your health</p>
+
+    <div class="doctor-card">
+        <h3>Dr. Arun</h3>
+        <p>Cardiologist</p>
+        <p>Experience: 8 Years</p>
+        <p>Available: 9 AM - 1 PM</p>
+        <button onclick="document.getElementById('appointmentForm').scrollIntoView()">
+            Book Appointment
+        </button>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Dr. Priya</h3>
+        <p>Dentist</p>
+        <p>Experience: 5 Years</p>
+        <p>Available: 10 AM - 2 PM</p>
+        <button onclick="document.getElementById('appointmentForm').scrollIntoView()">
+            Book Appointment
+        </button>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Dr. Kumar</h3>
+        <p>General Physician</p>
+        <p>Experience: 10 Years</p>
+        <p>Available: 9 AM - 5 PM</p>
+        <button onclick="document.getElementById('appointmentForm').scrollIntoView()">
+            Book Appointment
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
