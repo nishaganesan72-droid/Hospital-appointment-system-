@@ -38,7 +38,10 @@ if (registerForm) {
 
         alert("Registration Successful!");
 
-        registerForm.reset();
+registerForm.reset();
+
+document.querySelector(".register-container").style.display = "none";
+document.querySelector(".login-container").style.display = "block";
     });
 }
 
