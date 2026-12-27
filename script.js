@@ -66,8 +66,8 @@ if (loginForm) {
         ) {
             alert("Login Successful!");
             loginForm.reset();
-            registerContainer.style.display = "none";
-            homePage.style.display = "block";
+            document.querySelector(".login-container").style.display = "none";
+document.getElementById("homePage").style.display = "block";
         } else {
             alert("Invalid Email or Password!");
         }
