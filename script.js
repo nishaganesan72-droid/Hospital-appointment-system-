@@ -37,7 +37,7 @@ if (registerForm) {
         );
 
         alert("Registration Successful!");
-
+document.querySelector(".register-container").style.display = "none";
 registerForm.reset();
 
 document.querySelector(".register-container").style.display = "none";
