@@ -203,3 +203,6 @@ a {
         padding: 22px;
     }
 }
+.home-container {
+    display: none;
+}
