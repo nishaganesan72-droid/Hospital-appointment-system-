@@ -65,7 +65,7 @@ if (loginForm) {
             fields[1].value === savedUser.password
         ) {
             alert("Login Successful!");
-
+            loginForm.reset();
             registerContainer.style.display = "none";
             homePage.style.display = "block";
         } else {
